@@ -1,0 +1,15 @@
+```My goal is to be able to detect if a voice is AI or real efficiently with minimal computational resources.
+I could see potential applications for this technology in areas such as content moderation, copyright enforcement, and enhancing user trust in voice-based systems.
+We can achieve this by leveraging advanced audio processing techniques and machine learning algorithms to analyze vocal characteristics and identify patterns indicative of AI-generated speech.
+Some of these patterns include pitch variation, speech tempo, and the presence of synthetic artifacts.
+
+Processing
+To do this I will need a dataset.
+Then I can process the data using techniques such as trimming silence, normalizing volume, and extracting features like MFCCs (Mel-frequency cepstral coefficients) to prepare it for training.
+
+Training
+Once this is done, I can train a machine learning model on the processed dataset. This model will learn to distinguish between AI-generated and real human voices based on the extracted features. I can experiment with different algorithms, such as support vector machines, random forests, or deep learning approaches, to find the best-performing model for this task. I will start with a simple CNN.
+
+Finally, I can evaluate the model's performance using metrics such as accuracy, precision, recall, and F1 score. This will help me understand how well the model is able to differentiate between AI and human voices, and identify any areas for improvement.
+
+I might consider implementing a basic web interface to allow users to upload audio files.```
